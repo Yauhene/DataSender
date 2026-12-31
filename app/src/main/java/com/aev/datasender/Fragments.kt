@@ -81,7 +81,8 @@ fun findWhatsAppMark(activity: MainActivity,strIn: String, lastPos: Int): String
         oldString = oldString.replaceFirst(subStr, "")
         counter++
     }
-    prM("Количество удаленных фрагментов: ${counter}")
+    activity.delCounter = counter
+
 
     return oldString
 }

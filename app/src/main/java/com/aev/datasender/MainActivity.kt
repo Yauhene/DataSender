@@ -23,6 +23,7 @@ import com.aev.datasender.ui.theme.DataSenderTheme
 class MainActivity : ComponentActivity() {
     lateinit var etDisplay: TextView
     lateinit var butClear: Button
+    var delCounter: Int = -1
 //    val etDisplay: TextView = findViewById<TextView>(R.id.etDisplay)
 //    val butClear: Button = findViewById<Button>(R.id.butClear)
 
@@ -37,6 +38,7 @@ class MainActivity : ComponentActivity() {
 
         var Monitor: PrMonitor = PrMonitor(etDisplay, butClear)
         var stTr: String = ""
+
         PrM.init(Monitor)
         Monitor.clearView()
         makeArrayFilling()
@@ -51,8 +53,9 @@ class MainActivity : ComponentActivity() {
         butDelWAmarks.setOnClickListener {
             cursorPosition = Monitor.textView.selectionStart - 1
             newString = findWhatsAppMark(this,Monitor.textView.text.toString(), cursorPosition)
-//            Monitor.clearView()
+            Monitor.clearView()
             Monitor.show(newString)
+            prM("Количество удаленных фрагментов: ${delCounter}")
 
         }
     }
