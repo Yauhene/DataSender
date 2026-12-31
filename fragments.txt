@@ -1,0 +1,177 @@
+mpw08 - gda51514 czesc1;
+auto masz rozladowane puste
+w poniedzialek 21.09 na zal1 na 08am
+
+zal1 dsv - Nirostastraße 3, 47807 Krefeld, Niemcy
+ref LOAD REF DEKRE609323533
+poiwnno zajac 3,1ldm do;
+BEKO TECHNOLOGIES S.r.L.
+Via Druento82
+10078 Venaria
+
+zal2;
+SINC NOVATION Nettetal GmbH
+Lötscher Weg 102
+41334 Nettetal
+ref epay S-LS2601904, 11pal, 4,4ldm do;
+EPAY c/o Magazzini Generali
+Via Autosole 3
+20070 Cerro al Lambro
+
+zal3;
+August Vormann GmbH & Co. KG
+Weichselstr. 9 - 11
+58256 Ennepetal
+ref 1197899
+na 13ppal +1karton 5.6ldm do;
+Allchemet AG
+Werkstrasse 4
+6014 Luzern
+
+czyli,
+zal1; 3.1
+zal2; 4.4
+zal3 5,6
+prosze pilnowac i w razie czego zglaszac jesli gdzies bedzie wiecej
+
+--
+
+mpw08 - gda54514 czesc2;
+masz 1 zal do szwajcarii wiec pelne clo
+i dwa zal do wloch czyli t2 trzeba zrobic
+najpierw do FAST w neuenburg
+fast. customs solutions GmbH, c/O ESSO ⛽️, Westtangente 2, 79395 Neuenburg am Rhein, Niemcy tam 2x t2 tranzyt dokumenty na wlochy robisz
+i potem do agencji schenker na granicy weil/basel
+jak bedziesz miec wsztsko tzn 2x t2 i dok z schenkera
+wszystko to do celnikow po stronie niemieckiej podbic
+i do celnokow po stronie szwajarskiej podobic
+po rozl1 w szwajcarii lecisz na grancie szwajcarsko/wloska
+i tam podbijasz 2x t2 na wlochy
+--
+[23.09, 16:38] Michal exellent: zal na 13:30 jutro
+WHS Rivalta
+14 and 23 Via Adige 7
+10040 Rivalta di Torino
+[23.09, 16:38] Michal exellent: ref VR16002441 + 6556039
+[23.09, 16:38] Michal exellent: rozl w poniedzialek w;
+WHS Opel Bochum
+Hauptstr. 63
+44894 Bochum
+[23.09, 16:38] Michal exellent: fix 08:30am
+--
+[27.09, 18:19] Michal exellent: 28 09
+jak pusty daj znac
+i
+zal; Koblenz Zentrallager
+August-Horch-Str. 24-26
+56070 Koblenz
+[27.09, 18:20] Michal exellent: ref load ref 1202607406
+do;
+DENSO THERMAL
+FRAZIONE MASIO 24
+10046 Poirino
+
+ref LOAD REF 1202607408
+do;
+GUALINI LAMIERE
+VIA EUROPA 50
+24060 Bolgare
+
+LOAD REF 1202607292
+do;
+ALUDESIGN S.P.A.
+VIA TORCHIO 22
+24034 Cisano Bergamasco
+--
+[01.10, 12:46] Michal exellent: WHS Rivalta
+14 and 23 Via Adige 7
+10040 Rivalta di Torino
+[01.10, 12:46] Michal exellent: Do
+WHS Opel Bochum
+Hauptstr. 63
+44894 Bochum
+--
+[05.10, 10:46] Michal exellent: zal1
+PERSTORP SPECIALTY CHEMICALS AB
+KATHARINENSTR 61 C/O ATCOAT GMBH
+52353 DUEREN
+[05.10, 10:46] Michal exellent: ref load ref 7700473768
+na 4pal, 2.5ldm do;
+SICPA SA
+AVN ALBERT AMON 1
+1373 CHAVORNAY
+--
+[05.10, 11:11] Michal exellent: zal2 Alfred Talke GmbH & Co. KG
+An der Hasenkaule 31
+50354 Hürth
+ref LOAD REF 2200378151 na 2,5ldm
+na 5ibc do;
+BLASER SWISSLUBE AG
+WINTERSEISTRASSE 22
+3415 Rüegsauschachen
+[05.10, 11:12] Michal exellent: za3;
+LUCOBIT AG, C/O BASE
+KERKRADER STR., TOR
+50997 Köln
+ref LOAD REF SP38387,WES
+na 10pal do;
+Protechna AG
+Kriessernstrasse 22
+9462 Montlingen
+--
+zal KS TOOLS
+PDA Brumath - 1 Rue de Londres
+67670 Mommenheim
+ref WV - KS Mom. nach KS Die.
+na 33pal
+rozl w poniedzialek 8am w;
+KS Tools Werkzeuge und Maschinen Gm
+Waldstrasse 29
+63128 Dietzenbach
+
+tylko z ch na fr i de lec przez vallorbe
+https://maps.app.goo.gl/UNTFBSFDoD2JrEYR7
+--
+[09.10, 16:06] Michal exellent: zal PRODUKTIONS GMBH
+HOEHENSTRASSE 4
+65549 LIMBURG
+ref; 0146847333|0146855309
+[09.10, 16:06] Michal exellent: rozl w;
+LAITERIE DE SAINT DENIS DE L'HÔTEL
+10 ROUTE DE L'AÉRODROME
+45550 St Denis de l'Hôtel
+--
+[13.10, 15:36] Michal exellent: zal 1 bedzie w;
+[13.10, 15:36] Michal exellent: Brenntag Specialittes Lubrifiants
+1 Chemin de la MiVoie
+FR-76300 Sotteville Les Rouen
+Loadref BC144248
+4 IBC = 3420 kg
+
+Destination: Shell, Hohe-Schaar-Str. 36, DE-21107 Hamburg
+--
+Dufour Entrepots
+Avenue 1 / ZI Port Jerome II
+FR-76170 St Jean de Folleville
+Loadref : 5722 / 102213794-03-01
+1 PT Goods 13,6 LDM = 20440 kg
+
+ 
+
+Do:
+Hercorub Nv
+Industrieweg 72
+BE-3620 Lanaken
+--
+beda 4pal rozl1 w;
+TUCKER GMBH
+MAX-EYTH-STR. 1
+35394 Gießen
+ref 686071
++
+9pal na rozl2 w;
+HELLMOLD+PLANK GMBH
+EUROPASTR 9-11
+35394 Gießen
+ref 686072
+--
