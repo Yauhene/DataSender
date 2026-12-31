@@ -78,10 +78,10 @@ fun findWhatsAppMark(activity: MainActivity,strIn: String, lastPos: Int): String
         }
     }
     while (oldString.contains(subStr)) {
-        oldString = oldString.replace(subStr,"")
+        oldString = oldString.replaceFirst(subStr, "")
         counter++
-//        prM("counter", counter)
     }
+    prM("Количество удаленных фрагментов: ${counter}")
 
     return oldString
 }

@@ -51,7 +51,7 @@ class MainActivity : ComponentActivity() {
         butDelWAmarks.setOnClickListener {
             cursorPosition = Monitor.textView.selectionStart - 1
             newString = findWhatsAppMark(this,Monitor.textView.text.toString(), cursorPosition)
-            Monitor.clearView()
+//            Monitor.clearView()
             Monitor.show(newString)
 
         }
