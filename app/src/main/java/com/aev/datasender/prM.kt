@@ -14,6 +14,7 @@ object PrM {
             str == null && value == null ->
                 "=================================================================="
             value == null ->
+                " $str"
             else ->
                 " $str = $value"
         }
