@@ -2,6 +2,7 @@ package com.aev.datasender
 
 import android.R.attr.button
 import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import android.widget.Button
@@ -18,7 +19,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.aev.datasender.PrM.prM
 import com.aev.datasender.ui.theme.DataSenderTheme
-
 
 class MainActivity : ComponentActivity() {
     lateinit var etDisplay: TextView
@@ -48,6 +48,7 @@ class MainActivity : ComponentActivity() {
             Monitor.show(f_array[i].string)
             prM("===================")
         }
+// Обработчик кнопки удаления меток (butDelWAmarks)
         val butDelWAmarks = findViewById<Button>(R.id.button1)
         var newString: String = ""
         butDelWAmarks.setOnClickListener {
@@ -56,9 +57,16 @@ class MainActivity : ComponentActivity() {
             Monitor.clearView()
             Monitor.show(newString)
             prM("Количество удаленных фрагментов: ${delCounter}")
-
         }
+        // завершение, Обработчик кнопки удаления меток (butOcr)
+// Обработчик кнопки вызова OCR (C)
+        val butOcr = findViewById<Button>(R.id.butOcr)
+        butOcr.setOnClickListener {
+            startActivity(Intent(this, OcrActivity::class.java))
+        }
+        // завершение, Обработчик кнопки вызова OCR (butOcr)
     }
+
 }
 
 fun prLog(str: String? = null, value: Any? = null) {
